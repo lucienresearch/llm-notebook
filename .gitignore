@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large for git)
+*.bin
+*.pt
+*.pth
+
+# nanoGPT outputs
+nanoGPT/out-*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# wandb
+wandb/
+
+# Environment
+.env
+venv/
+.venv/
+CLAUDE.md
